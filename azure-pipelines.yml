@@ -18,8 +18,16 @@
 #     echo See https://aka.ms/yaml
 #   displayName: 'Run a multi-line script'
 
-trigger:
-- main
+# trigger:
+# - main
+
+schedules:
+- cron: "0 22 * * *"
+  displayName: Nightly Regression Run
+  branches:
+    include:
+    - main
+  always: true
 
 pool:
   vmImage: 'ubuntu-latest'
