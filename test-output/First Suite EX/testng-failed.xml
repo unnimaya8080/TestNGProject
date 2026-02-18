@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [First Suite EX]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Creating Test suite Ex 1(failed)">
+    <classes>
+      <class name="testcases.SoftAssertionsTestNG">
+        <methods>
+          <include name="softassertions"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testcases.SoftAssertionsTestNG -->
+    </classes>
+  </test> <!-- Creating Test suite Ex 1(failed) -->
+  <test thread-count="5" name="Creating Test suite Ex 2(failed)">
+    <classes>
+      <class name="testcases.AssertionsTestNG">
+        <methods>
+          <include name="AssertionsTest"/>
+        </methods>
+      </class> <!-- testcases.AssertionsTestNG -->
+    </classes>
+  </test> <!-- Creating Test suite Ex 2(failed) -->
+  <test thread-count="5" name="Creating Test suite Ex 4(failed)">
+    <classes>
+      <class name="testcases.TestCaseDependencies">
+        <methods>
+          <include name="Search"/>
+          <include name="Login"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testcases.TestCaseDependencies -->
+    </classes>
+  </test> <!-- Creating Test suite Ex 4(failed) -->
+</suite> <!-- Failed suite [First Suite EX] -->

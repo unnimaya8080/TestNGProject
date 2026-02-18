@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="First Suite EX">
+
+	<!-- test thread-count="5" name="Test" --> <!-- thread count is not needed as it is applicable for ||al execution -->
+	
+	
+
+	<test name="Creating Test suite Ex 1">
+		<classes>
+		<!-- Since we selected 4 classes to cfeate the test suite  -->
+			<class name="testcases.SoftAssertionsTestNG" />  
+		
+		</classes>
+	</test> <!-- Test -->
+
+	<test name="Creating Test suite Ex 2">
+		<classes>
+
+			<class name="testcases.AssertionsTestNG" />
+		
+
+		</classes>
+	</test> <!-- Test -->
+
+	<test name="Creating Test suite Ex 3">
+		<classes>
+ 
+			<class name="testcases.IntroductionTestNG" />
+ 
+		</classes>
+	</test> <!-- Test -->
+
+	<test name="Creating Test suite Ex 4">
+		<classes>
+	 
+			<class name="testcases.TestCaseDependencies" />
+		</classes>
+	</test> <!-- Test -->
+
+
+
+
+</suite> <!-- Suite -->

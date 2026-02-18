@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Parallel Suite" parallel="tests" thread-count="2">   <!-- thread=2 means Run at most 2 tests at the same time  -->
+    <test name="Parallel Test">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="ParallelTest.ParallelTestEx"/>
+        </classes>
+    </test>
+    
+    
+    <test name="Parallel Test2">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="ParallelTest.ParallelTestEx"/>
+        </classes>
+    </test>
+    
+</suite>

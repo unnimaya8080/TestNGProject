@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Creating Test suite Ex 1(failed)">
+    <classes>
+      <class name="testcases.SoftAssertionsTestNG">
+        <methods>
+          <include name="softassertions"/>
+        </methods>
+      </class> <!-- testcases.SoftAssertionsTestNG -->
+      <class name="testcases.AssertionsTestNG">
+        <methods>
+          <include name="AssertionsTest"/>
+        </methods>
+      </class> <!-- testcases.AssertionsTestNG -->
+      <class name="testcases.TestCaseDependencies">
+        <methods>
+          <include name="Search"/>
+          <include name="Login"/>
+        </methods>
+      </class> <!-- testcases.TestCaseDependencies -->
+    </classes>
+  </test> <!-- Creating Test suite Ex 1(failed) -->
+  <test thread-count="5" name="Creating Test suite Ex 2(failed)">
+    <classes>
+      <class name="testcases.SoftAssertionsTestNG">
+        <methods>
+          <include name="softassertions"/>
+        </methods>
+      </class> <!-- testcases.SoftAssertionsTestNG -->
+      <class name="testcases.AssertionsTestNG">
+        <methods>
+          <include name="AssertionsTest"/>
+        </methods>
+      </class> <!-- testcases.AssertionsTestNG -->
+      <class name="testcases.TestCaseDependencies">
+        <methods>
+          <include name="Search"/>
+          <include name="Login"/>
+        </methods>
+      </class> <!-- testcases.TestCaseDependencies -->
+    </classes>
+  </test> <!-- Creating Test suite Ex 2(failed) -->
+  <test thread-count="5" name="Creating Test suite Ex 3(failed)">
+    <classes>
+      <class name="testcases.SoftAssertionsTestNG">
+        <methods>
+          <include name="softassertions"/>
+        </methods>
+      </class> <!-- testcases.SoftAssertionsTestNG -->
+      <class name="testcases.AssertionsTestNG">
+        <methods>
+          <include name="AssertionsTest"/>
+        </methods>
+      </class> <!-- testcases.AssertionsTestNG -->
+      <class name="testcases.TestCaseDependencies">
+        <methods>
+          <include name="Search"/>
+          <include name="Login"/>
+        </methods>
+      </class> <!-- testcases.TestCaseDependencies -->
+    </classes>
+  </test> <!-- Creating Test suite Ex 3(failed) -->
+  <test thread-count="5" name="Creating Test suite Ex 4(failed)">
+    <classes>
+      <class name="testcases.SoftAssertionsTestNG">
+        <methods>
+          <include name="softassertions"/>
+        </methods>
+      </class> <!-- testcases.SoftAssertionsTestNG -->
+      <class name="testcases.AssertionsTestNG">
+        <methods>
+          <include name="AssertionsTest"/>
+        </methods>
+      </class> <!-- testcases.AssertionsTestNG -->
+      <class name="testcases.TestCaseDependencies">
+        <methods>
+          <include name="Search"/>
+          <include name="Login"/>
+        </methods>
+      </class> <!-- testcases.TestCaseDependencies -->
+    </classes>
+  </test> <!-- Creating Test suite Ex 4(failed) -->
+</suite> <!-- Failed suite [Suite] -->

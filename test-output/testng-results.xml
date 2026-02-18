@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="3" failed="3" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-18T16:33:47Z" name="First Suite EX" finished-at="2026-02-18T16:33:47Z" duration-ms="274">
+    <groups>
+    </groups>
+    <test started-at="2026-02-18T16:33:47Z" name="Creating Test suite Ex 1" finished-at="2026-02-18T16:33:47Z" duration-ms="53">
+      <class name="testcases.SoftAssertionsTestNG">
+        <test-method signature="softassertions()[pri:0, instance:testcases.SoftAssertionsTestNG@3c3d9b6b]" started-at="2026-02-18T16:33:47Z" name="softassertions" finished-at="2026-02-18T16:33:47Z" duration-ms="15" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+expected [WelcomeHome] but found [Welcome],
+Wrong image expected [true] but found [false],
+Wrong content expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+expected [WelcomeHome] but found [Welcome],
+Wrong image expected [true] but found [false],
+Wrong content expected [true] but found [false]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:43)
+at testcases.SoftAssertionsTestNG.softassertions(SoftAssertionsTestNG.java:37)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- softassertions -->
+      </class> <!-- testcases.SoftAssertionsTestNG -->
+    </test> <!-- Creating Test suite Ex 1 -->
+    <test started-at="2026-02-18T16:33:47Z" name="Creating Test suite Ex 2" finished-at="2026-02-18T16:33:47Z" duration-ms="6">
+      <class name="testcases.AssertionsTestNG">
+        <test-method signature="AssertionsTest()[pri:0, instance:testcases.AssertionsTestNG@5c90e579]" started-at="2026-02-18T16:33:47Z" name="AssertionsTest" finished-at="2026-02-18T16:33:47Z" duration-ms="2" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Welcome] but found [come]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Welcome] but found [come]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertEqualsImpl(Assert.java:137)
+at org.testng.Assert.assertEquals(Assert.java:118)
+at org.testng.Assert.assertEquals(Assert.java:453)
+at org.testng.Assert.assertEquals(Assert.java:463)
+at testcases.AssertionsTestNG.AssertionsTest(AssertionsTestNG.java:18)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AssertionsTest -->
+      </class> <!-- testcases.AssertionsTestNG -->
+    </test> <!-- Creating Test suite Ex 2 -->
+    <test started-at="2026-02-18T16:33:47Z" name="Creating Test suite Ex 3" finished-at="2026-02-18T16:33:47Z" duration-ms="17">
+      <class name="testcases.IntroductionTestNG">
+        <test-method is-config="true" signature="EstablishDBConnection()[pri:0, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="EstablishDBConnection" finished-at="2026-02-18T16:33:47Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EstablishDBConnection -->
+        <test-method is-config="true" signature="DisconnectDBConnection()[pri:0, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="DisconnectDBConnection" finished-at="2026-02-18T16:33:47Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DisconnectDBConnection -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="LaunchBrowser" finished-at="2026-02-18T16:33:47Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="Login()[pri:1, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="Login" finished-at="2026-02-18T16:33:47Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="CloseBrowser" finished-at="2026-02-18T16:33:47Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="LaunchBrowser" finished-at="2026-02-18T16:33:47Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="Search()[pri:2, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="Search" finished-at="2026-02-18T16:33:47Z" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Search -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="CloseBrowser" finished-at="2026-02-18T16:33:47Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="DisconnectDBConnection()[pri:0, instance:testcases.IntroductionTestNG@d21a74c]" started-at="2026-02-18T16:33:47Z" name="DisconnectDBConnection" finished-at="2026-02-18T16:33:47Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DisconnectDBConnection -->
+      </class> <!-- testcases.IntroductionTestNG -->
+    </test> <!-- Creating Test suite Ex 3 -->
+    <test started-at="2026-02-18T16:33:47Z" name="Creating Test suite Ex 4" finished-at="2026-02-18T16:33:47Z" duration-ms="19">
+      <class name="testcases.TestCaseDependencies">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.TestCaseDependencies@2f465398]" started-at="2026-02-18T16:33:47Z" name="setUp" finished-at="2026-02-18T16:33:47Z" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Login()[pri:1, instance:testcases.TestCaseDependencies@2f465398]" started-at="2026-02-18T16:33:47Z" name="Login" finished-at="2026-02-18T16:33:47Z" duration-ms="2" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Forcefully failing the test]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Forcefully failing the test
+at org.testng.Assert.fail(Assert.java:96)
+at testcases.TestCaseDependencies.Login(TestCaseDependencies.java:14)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Search()[pri:2, instance:testcases.TestCaseDependencies@2f465398]" started-at="2026-02-18T16:33:47Z" name="Search" finished-at="2026-02-18T16:33:47Z" depends-on-methods="testcases.TestCaseDependencies.Login" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method TestCaseDependencies.Search()[pri:2, instance:testcases.TestCaseDependencies@2f465398] depends on not successfully finished methods]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method TestCaseDependencies.Search()[pri:2, instance:testcases.TestCaseDependencies@2f465398] depends on not successfully finished methods
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:888)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Search -->
+        <test-method signature="Addtocart()[pri:3, instance:testcases.TestCaseDependencies@2f465398]" started-at="2026-02-18T16:33:47Z" name="Addtocart" finished-at="2026-02-18T16:33:47Z" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Addtocart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.TestCaseDependencies@2f465398]" started-at="2026-02-18T16:33:47Z" name="tearDown" finished-at="2026-02-18T16:33:47Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.TestCaseDependencies -->
+    </test> <!-- Creating Test suite Ex 4 -->
+  </suite> <!-- First Suite EX -->
+</testng-results>
